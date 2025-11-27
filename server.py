@@ -483,7 +483,8 @@ def submit_gerrit_review(
         "submitted": response,
     }
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server."""
     try:
         logger.info("Starting Gerrit Review MCP server")
         # Initialize and run the server
@@ -491,3 +492,6 @@ if __name__ == "__main__":
     except Exception as e:
         logger.error(f"Failed to start MCP server: {str(e)}")
         raise
+
+if __name__ == "__main__":
+    main()
